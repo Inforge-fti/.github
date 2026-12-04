@@ -1,6 +1,10 @@
 <div align="center">
 
 # INFORGE
+
+![Uploading inforge-fti-banner.gif…]()
+
+
 ### *Informatics Community for Growth, Building, and Leadership*
 
 **LEARN • BUILD • SHARE • LEAD**
