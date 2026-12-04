@@ -1,12 +1,6 @@
-<div align="center">
-
-# INFORGE
-
 <img width="1000" height="429" alt="inforge-fti-banner" src="https://github.com/user-attachments/assets/9c838463-3686-4e2c-8b50-4f21028acabc" />
 
 ### *Informatics Community for Growth, Building, and Leadership*
-
-**LEARN • BUILD • SHARE • LEAD**
 
 [![Instagram](https://img.shields.io/badge/Instagram-@inf.engineering-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/inf.engineering)
 
