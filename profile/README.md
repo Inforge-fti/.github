@@ -34,6 +34,14 @@ Komunitas ini menjadi wadah untuk memperkuat pengetahuan, mengembangkan keteramp
 
 ---
 
+### 👥 OUR MEMBERS
+---
+<a href="https://github.com/orgs/Inforge-fti/people">
+  <img src="https://contrib.rocks/image?repo=Inforge-fti/.github" />
+</a>
+
+---
+
 <div align="center">
   <sub><b>LEARN • BUILD • SHARE • LEAD</b> — Fakultas Teknologi Informasi (FTI) Universitas Bale Bandung</sub>
 </div>
