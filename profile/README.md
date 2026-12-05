@@ -11,7 +11,7 @@
 ---
 
 ## 📖 ABOUT INFORGE
-**INFORGE** merupakan komunitas pengembangan kompetensi dan kolaborasi mahasiswa **Fakultas Teknologi Informasi (FTI)** yang melibatkan mahasiswa Program Studi **Teknik Informatika** dan **Sistem Informasi** lintas angkatan.
+**INFORGE** merupakan komunitas pengembangan kompetensi dan kolaborasi mahasiswa **Fakultas Teknologi Informasi (FTI)** **universitas bale bandung** yang melibatkan mahasiswa Program Studi **Teknik Informatika** dan **Sistem Informasi** lintas angkatan.
 
 Komunitas ini menjadi wadah untuk memperkuat pengetahuan, mengembangkan keterampilan, berbagi pengalaman, serta membangun kolaborasi dalam bidang teknologi dan sistem informasi.
 
